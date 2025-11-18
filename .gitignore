@@ -1,0 +1,23 @@
+Arquivo de segredos do Backend
+
+NUNCA envie sua senha para o GitHub!
+
+backend/.env
+
+Dependências do Backend
+
+backend/node_modules
+
+Dependências do Frontend
+
+frontend/node_modules
+
+Logs do NPM
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+Arquivos de build (se você for gerar)
+
+/dist
